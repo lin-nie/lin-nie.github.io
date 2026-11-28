@@ -38,13 +38,12 @@ const zh: SiteContent = {
       { name: '东京大学', role: '博士', period: '2025–至今', logoKey: 'utokyo' },
       { name: '卡内基梅隆大学', role: '博士（共同指导）', period: '2025–至今', logoKey: 'cmu' },
       { name: 'JSPS', role: '特别研究员（DC2）', period: '2026–至今', logoKey: 'jsps' },
-      { name: '亚马逊机器人（Amazon Robotics）', role: '机器人项目负责人', period: '2026–至今', logoKey: 'amazon' },
       { name: '微软亚洲研究院', role: '研究实习', period: '2024–2025', logoKey: 'microsoft' },
       { name: '索尼 R&D', role: '研究实习', period: '2023', logoKey: 'sony' },
     ],
     cvNote: '我的简历可以从<a href="#" target="_blank" rel="noopener">这里</a>下载。',
     internshipNote:
-      '我正在积极寻找 2027 年 Research Scientist 暑期实习机会<br />——不限工作地点，欢迎<a href="mailto:nielin@iis.u-tokyo.ac.jp">联系我</a>！<br />我将参加 <a href="https://www.corl.org/">CoRL 2026</a>（11月9–12日，奥斯汀），欢迎线下交流，请直接<a href="mailto:nielin@iis.u-tokyo.ac.jp">邮件联系我</a>！',
+      '我正在积极寻找 2027 年 Research Scientist 暑期实习机会',
     socialHints: {
       github: '看看我的代码',
       scholar: '了解我',
@@ -61,11 +60,12 @@ const zh: SiteContent = {
   news: [
   { date: "2026.10", html: "我将参加 <a href=\"https://www.corl.org/\">2026 年机器人学习大会（CoRL 2026）</a>（11月9日–12日）——德克萨斯州奥斯汀见！" },
   { date: "2026.10", html: "荣获 <a href=\"https://sites.google.com/g.ecc.u-tokyo.ac.jp/2026-iis-award/home\">UTokyo-IIS Research Collaboration Initiative Award 2026</a>！该奖表彰积极开展产学研、地区及国际合作研究的研究生，每年度东京大学只评选 5 人。", photo: "iisAward", photoAlt: "UTokyo-IIS Research Collaboration Initiative Award 2026 海报" },
-  { date: "2026.10", html: "<a href=\"https://2026.ieee-iros.org/\">IROS 2026</a> 期间，我们实验室在 CMU 机器人设施参观活动中向参会者展示了亚马逊机器人，相关报道见 <a href=\"https://www.cmu.edu/news/stories/archives/2026/october/cmu-robotics-expertise-and-facilities-attract-iros-2026-conference-attendees\">CMU News</a> 和 <a href=\"https://www.linkedin.com/posts/cmu-ri_iros2026-iros2026-activity-7516229059706560512-dhmF/\">CMU RI 的 LinkedIn</a>！", photo: "irosSprout", photoAlt: "IROS 2026 CMU 设施参观中的亚马逊机器人" },
+  { date: "2026.10", html: "<a href=\"https://2026.ieee-iros.org/\">IROS 2026</a> 期间，<a href=\"https://www.ri.cmu.edu/robotics-groups/cognitive-assistance-laboratory/\">我们实验室</a>在 CMU 机器人设施参观活动中向参会者展示了<a href=\"https://www.amazon.com/\">亚马逊</a>机器人，相关报道见 <a href=\"https://www.cmu.edu/news/stories/archives/2026/october/cmu-robotics-expertise-and-facilities-attract-iros-2026-conference-attendees\">CMU News</a> 和 <a href=\"https://www.linkedin.com/posts/cmu-ri_iros2026-iros2026-activity-7516229059706560512-dhmF/\">CMU RI 的 LinkedIn</a>！", photo: "irosSprout", photoAlt: "IROS 2026 CMU 设施参观中的亚马逊机器人" },
   { date: "2026.10", html: "和 CMU 社区一起庆祝 Ken Griffin 向卡内基梅隆大学捐赠历史性的 30 亿美元，还和他自拍了一张！详见 <a href=\"https://www.cmu.edu/news/stories/archives/2026/october/cmu-community-celebrates-transformational-3b-gift\">CMU News</a> 和我的 <a href=\"https://www.linkedin.com/posts/nie-lin_carnegiemellon-cmu-robotics-ugcPost-7513271201990041601-kdEp/\">LinkedIn 动态</a>。", photo: "cmuGift", photoAlt: "在 CMU 捐赠庆祝活动上与 Ken Griffin 自拍" },
   { date: "2026.09", html: "好消息！我将出席 <a href=\"https://2026.ieee-iros.org/\">IROS 2026</a>——匹兹堡见。" },
   { date: "2026.08", html: "在第七届 <a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7498943727135150080/\">CMU Robot Learning Workshop</a> 上度过了愉快的一天，我做了一个关于 <a href=\"https://lin-nie.github.io/SiMDex/\">SiMDex</a> 的闪电演讲——感谢 <a href=\"https://www.ri.cmu.edu/ri-faculty/david-held/\">David Held</a> 教授和 Madhavan Iyengar 的组织！" },
   { date: "2026.08", html: "开启在<a href=\"https://en.wikipedia.org/wiki/Pittsburgh\">匹兹堡</a>的新旅程，我进入<a href=\"https://www.cmu.edu/\">卡内基梅隆大学</a><a href=\"https://www.ri.cmu.edu/\">机器人研究所（Robotics Institute）</a>，跟随 <a href=\"https://kriskitani.github.io/\">Kris Kitani</a> 教授学习。这座三河交汇、昔日钢铁之城⚙️如今跳动着机器人🤖脉搏的城市，感觉正是为世界未来筑梦的绝佳之地。" },
+  { date: "2026.06", html: "荣获 <a href=\"https://cvpr.thecvf.com/Conferences/2026/ProgramCommittee#outstanding-reviewer\">CVPR 2026 杰出审稿人（Outstanding Reviewer）</a>！", photo: "cvprOutstandingReviewer", photoAlt: "CVPR 2026 杰出审稿人证书" },
   { date: "2026.04", html: "恭喜！我获得了<a href=\"https://www.jsps.go.jp/english/e-pd/\">日本学术振兴会特别研究员（DC2）</a>资助，这是日本博士生所能获得的最具声望的奖学金之一。" },
   { date: "2026.01", html: "恭喜！一篇论文被 <a href=\"https://iclr.cc/\">ICLR 2026</a> 接收，Openreview已上线。 <a href=\"https://openreview.net/forum?id=DGcoJINQ7P\">[Openreview]</a>" },
   { date: "2025.08", html: "在 <a href='https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/' target=\"_blank\">微软亚洲研究院（Microsoft Research Asia）</a> 实习期间，因卓越贡献荣获 <a href=\"https://www.linkedin.com/posts/nie-lin_microsoftresearch-msra-starsoftomorrow-activity-7348623900131368961-Ec9R/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADanPIUBOzRUiTiGYjfxReqR5Wk96pMfoKg\">“Stars of Tomorrow”</a> 奖，感谢导师与团队的支持！" },
@@ -256,12 +256,31 @@ const zh: SiteContent = {
       photoAlt: "UTokyo-IIS Research Collaboration Initiative Award 2026 海报",
     },
     {
+      text: 'CVPR 2026 杰出审稿人（Outstanding Reviewer）',
+      url: 'https://cvpr.thecvf.com/Conferences/2026/ProgramCommittee#outstanding-reviewer',
+      photo: 'cvprOutstandingReviewer',
+      photoAlt: 'CVPR 2026 杰出审稿人证书',
+    },
+    {
       text: '微软亚洲研究院 - 明日之星（Stars of Tomorrow）奖',
       url: 'https://www.linkedin.com/posts/nie-lin_microsoftresearch-msra-starsoftomorrow-share-7348623898764115969-qQQJ/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADanPIUBOzRUiTiGYjfxReqR5Wk96pMfoKg',
       photo: 'starsOfTomorrow',
       photoAlt: "微软亚洲研究院明日之星（Stars of Tomorrow）奖证书",
     },
     { text: '优秀本科生论文' },
+  ],
+
+  serviceTitle: '学术服务',
+  service: [
+    {
+      label: '会议审稿人',
+      items: [
+        { area: "计算机视觉：", html: "CVPR&nbsp;2025、2026（2026 年<strong><a href=\"https://cvpr.thecvf.com/Conferences/2026/ProgramCommittee#outstanding-reviewer\">杰出审稿人</a></strong>） · ICCV&nbsp;2025 · ECCV&nbsp;2026 · WACV&nbsp;2026" },
+        { area: "机器学习与人工智能：", html: "NeurIPS&nbsp;2025、2026 · ICLR&nbsp;2025、2026 · ICML&nbsp;2025、2026 · AAAI&nbsp;2026" },
+        { area: "机器人：", html: "CoRL&nbsp;2025、2026 · ICRA&nbsp;2026 · IROS&nbsp;2026" },
+        { area: "多媒体：", html: "ACM&nbsp;MM&nbsp;2025" },
+      ],
+    },
   ],
 
   fundTitle: '参与基金',

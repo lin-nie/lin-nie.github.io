@@ -6,6 +6,7 @@ import PublicationsSection from './components/PublicationsSection.vue'
 import EducationSection from './components/EducationSection.vue'
 import HonorsSection from './components/HonorsSection.vue'
 import ScientificFundSection from './components/ScientificFundSection.vue'
+import AcademicServiceSection from './components/AcademicServiceSection.vue'
 import AppFooter from './components/AppFooter.vue'
 </script>
 
@@ -18,6 +19,7 @@ import AppFooter from './components/AppFooter.vue'
     <EducationSection />
     <HonorsSection />
     <ScientificFundSection />
+    <AcademicServiceSection />
   </main>
   <AppFooter />
 </template>

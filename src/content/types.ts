@@ -116,6 +116,9 @@ export interface SiteContent {
   awardsLabel: string
   awards: { text: string; url?: string; photo?: string; photoAlt?: string }[]
 
+  serviceTitle: string
+  service: { label: string; items: { area: string; html: string }[] }[]
+
   fundTitle: string
   navFund: string
   scientificFund: { name: string; match: string; note?: string; role: string }[]
