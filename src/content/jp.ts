@@ -10,16 +10,7 @@ const jp: SiteContent = {
     easterEggPhotoCaption: '撮影日：2025年11月、アメリカ、ハワイ 🌺',
     easterEggPhotoSubtitle: '（人生の写真）',
     easterEggHint: '🥚 クリックしてイースターエッグを見る',
-    bio: `私は<a href="https://www.u-tokyo.ac.jp/ja/index.html" target="_blank" rel="noopener">東京大学</a>の
-      <a href="https://sites.google.com/ut-vision.org/ysato/" target="_blank" rel="noopener">佐藤洋一</a>教授と
-      <a href="https://www.cmu.edu/" target="_blank" rel="noopener">カーネギーメロン大学</a>の
-      <a href="https://kriskitani.github.io/" target="_blank" rel="noopener">Kris Kitani</a>教授の共同指導のもと、
-      博士課程2年生（D2）として研究を行っています。
-      東京大学<a href="https://www.iis.u-tokyo.ac.jp/ja/" target="_blank" rel="noopener">生産技術研究所（IIS）</a>、
-      およびカーネギーメロン大学<a href="https://www.ri.cmu.edu/" target="_blank" rel="noopener">ロボティクス研究所</a>に所属しています。
-      現在、日本の博士課程学生にとって最も権威ある奨学金の一つである
-      <a href="https://www.jsps.go.jp/j-pd/" target="_blank" rel="noopener">日本学術振興会（JSPS）特別研究員（DC2）</a>
-      の支援を受けて、博士課程に取り組んでいます。`,
+    bio: `私は<a href="https://www.u-tokyo.ac.jp/ja/index.html" target="_blank" rel="noopener">東京大学</a>の博士課程2年生（D2）で、<a href="https://sites.google.com/ut-vision.org/ysato/" target="_blank" rel="noopener">佐藤洋一</a>教授の指導のもと、<a href="https://www.cmu.edu/" target="_blank" rel="noopener">カーネギーメロン大学</a>の<a href="https://kriskitani.github.io/" target="_blank" rel="noopener">Kris&nbsp;Kitani</a>教授の共同指導も受けています。東京大学<a href="https://www.iis.u-tokyo.ac.jp/ja/" target="_blank" rel="noopener">生産技術研究所（IIS）</a>を拠点とし、現在はカーネギーメロン大学<a href="https://www.ri.cmu.edu/" target="_blank" rel="noopener">ロボティクス研究所</a>に客員研究員として滞在しています。博士課程の研究は、日本の博士課程学生にとって最も権威ある奨学金の一つである<a href="https://www.jsps.go.jp/j-pd/" target="_blank" rel="noopener">日本学術振興会（JSPS）特別研究員（DC2）</a>の支援を受けており、CMU RIとの共同研究には<a href="https://www.jst.go.jp/aspire/en/index.html" target="_blank" rel="noopener">JST&nbsp;ASPIRE</a>の支援も受けています。`,
     researchStatement: `<strong>機械がどのようにして物理世界を知覚し行動できるようになるのか</strong>、私はそこに強い関心を持っています——
       その答えは、私たちが持つ最も豊かな身体的経験の源、すなわち<strong>人間自身とその背後にある神経信号</strong>にあるのかもしれません。
       私の研究は、<strong>人間中心のマルチモーダル知覚</strong>と<strong>脳型の身体性知能</strong>を中心に据え、
@@ -39,7 +30,7 @@ const jp: SiteContent = {
     },
     affiliations: [
       { name: '東京大学', role: '博士', period: '2025–現在', logoKey: 'utokyo' },
-      { name: 'カーネギーメロン大学', role: '博士課程（共同指導）', period: '2025–現在', logoKey: 'cmu' },
+      { name: 'カーネギーメロン大学', role: '客員研究員（共同指導）', period: '2026–2027', logoKey: 'cmu' },
       { name: 'JSPS', role: '特別研究員（DC2）', period: '2026–現在', logoKey: 'jsps' },
       { name: 'マイクロソフトリサーチアジア', role: '研究インターン', period: '2024–2025', logoKey: 'microsoft' },
       { name: 'ソニー R&D', role: '研究インターン', period: '2023', logoKey: 'sony' },

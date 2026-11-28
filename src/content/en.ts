@@ -10,16 +10,15 @@ const en: SiteContent = {
     easterEggPhotoCaption: 'Photo taken in Nov. 2025, Hawaii 🌺, USA',
     easterEggPhotoSubtitle: '(My life photo)',
     easterEggHint: '🥚 Click for an easter egg',
-    bio: `I am a second-year PhD student (D2) co-advised by Prof.
-      <a href="https://sites.google.com/ut-vision.org/ysato/" target="_blank" rel="noopener">Yoichi Sato</a>
-      at <a href="https://www.u-tokyo.ac.jp/en/" target="_blank" rel="noopener">the University of Tokyo</a>
-      and Prof. <a href="https://kriskitani.github.io/" target="_blank" rel="noopener">Kris Kitani</a>
-      at <a href="https://www.cmu.edu/" target="_blank" rel="noopener">Carnegie Mellon University</a>.
-      I work with the <a href="https://www.iis.u-tokyo.ac.jp/en/" target="_blank" rel="noopener">Institute of Industrial Science</a>
-      at the UTokyo and the <a href="https://www.ri.cmu.edu/" target="_blank" rel="noopener">Robotics Institute</a> at Carnegie Mellon University.
-      I am currently pursuing my PhD with the support of the
+    bio: `I am a second-year PhD student (D2) at <a href="https://www.u-tokyo.ac.jp/en/" target="_blank" rel="noopener">the University of Tokyo</a>,
+      advised by Prof. <a href="https://sites.google.com/ut-vision.org/ysato/" target="_blank" rel="noopener">Yoichi Sato</a>
+      and co-advised by Prof. <a href="https://kriskitani.github.io/" target="_blank" rel="noopener">Kris Kitani</a> at <a href="https://www.cmu.edu/" target="_blank" rel="noopener">Carnegie Mellon University</a>.
+      I am based at the <a href="https://www.iis.u-tokyo.ac.jp/en/" target="_blank" rel="noopener">Institute of Industrial Science</a>, the University of Tokyo,
+      and am currently a visiting scholar at the <a href="https://www.ri.cmu.edu/" target="_blank" rel="noopener">Robotics Institute</a>, Carnegie Mellon University.
+      My PhD is supported by the
       <a href="https://www.jsps.go.jp/english/e-pd/" target="_blank" rel="noopener">JSPS Research Fellowship for Young Scientists (DC2)</a>,
-      one of the most prestigious fellowships for doctoral students in Japan.`,
+      one of the most prestigious fellowships for doctoral students in Japan,
+      and by <a href="https://www.jst.go.jp/aspire/en/index.html" target="_blank" rel="noopener">JST&nbsp;ASPIRE</a> for my research with CMU RI.`,
     researchStatement: `I am curious about how machines can learn to <strong>perceive and act in the physical world</strong>—and the answer may lie
       in the richest source of embodied experience we have: <strong>humans themselves, and the neural signals behind them</strong>.
       My research centers on <strong>human-centered multimodal perception</strong> and <strong>neuro-inspired embodied intelligence</strong>, using
@@ -39,7 +38,7 @@ const en: SiteContent = {
     },
     affiliations: [
       { name: 'The University of Tokyo', role: 'Ph.D.', period: "'25–", logoKey: 'utokyo' },
-      { name: 'Carnegie Mellon University', role: 'Ph.D. (Co-Advised)', period: "'25–", logoKey: 'cmu' },
+      { name: 'Carnegie Mellon University', role: 'Visiting Scholar (Co‑Advised)', period: "'26–'27", logoKey: 'cmu' },
       { name: 'JSPS', role: 'Research Fellow (DC2)', period: "'26–", logoKey: 'jsps' },
       { name: 'Microsoft Research Asia', role: 'Research Intern', period: "'24–'25", logoKey: 'microsoft' },
       { name: 'Sony R&D', role: 'Research Intern', period: "'23", logoKey: 'sony' },
