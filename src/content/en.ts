@@ -7,7 +7,7 @@ const en: SiteContent = {
     name: 'Nie (Elon) Lin',
     degree: 'Ph.D. Student (D2)',
     photoCaption: 'Photo taken in Aug. 2026, CMU 🤖, Pittsburgh ⚙️, USA',
-    easterEggPhotoCaption: 'Photo taken in Nov. 2025, Hawaii 🌺, USA',
+    easterEggPhotoCaption: 'Photo taken in Oct. 2025, Hawaii 🌺, USA',
     easterEggPhotoSubtitle: '(My life photo)',
     easterEggHint: '🥚 Click for an easter egg',
     bio: `I am a second-year PhD student (D2) at <a href="https://www.u-tokyo.ac.jp/en/" target="_blank" rel="noopener">the University of Tokyo</a>,

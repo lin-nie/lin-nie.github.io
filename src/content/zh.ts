@@ -7,7 +7,7 @@ const zh: SiteContent = {
     name: '林 涅',
     degree: '博士 (D2)',
     photoCaption: '拍摄于 2026 年 8 月，CMU 🤖，匹兹堡 ⚙️，美国',
-    easterEggPhotoCaption: '拍摄于 2025 年 11 月，美国，夏威夷 🌺',
+    easterEggPhotoCaption: '拍摄于 2025 年 10 月，美国，夏威夷 🌺',
     easterEggPhotoSubtitle: '（我的人生照片）',
     easterEggHint: '🥚 点击查看彩蛋',
     bio: `我是<a href="https://www.u-tokyo.ac.jp/zh/index.html" target="_blank" rel="noopener">东京大学</a>博士二年级研究生（D2），导师为<a href="https://sites.google.com/ut-vision.org/ysato/" target="_blank" rel="noopener">佐藤洋一</a>教授，并由<a href="https://www.cmu.edu/" target="_blank" rel="noopener">卡内基梅隆大学</a>的<a href="https://kriskitani.github.io/" target="_blank" rel="noopener">Kris&nbsp;Kitani</a>教授共同指导。我在东京大学<a href="https://www.iis.u-tokyo.ac.jp/en/" target="_blank" rel="noopener">生产技术研究所（IIS）</a>从事研究，目前在卡内基梅隆大学<a href="https://www.ri.cmu.edu/" target="_blank" rel="noopener">机器人研究所（Robotics Institute）</a>担任访问学者。我的博士研究由<a href="https://www.jsps.go.jp/english/e-pd/" target="_blank" rel="noopener">日本学术振兴会（JSPS）特别研究员（DC2）</a>资助——这是日本博士生所能获得的最具声望的奖学金之一；我与CMU RI的合作研究则由<a href="https://www.jst.go.jp/aspire/en/index.html" target="_blank" rel="noopener">JST&nbsp;ASPIRE</a>资助。`,

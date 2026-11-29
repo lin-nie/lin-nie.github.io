@@ -7,7 +7,7 @@ const jp: SiteContent = {
     name: '林 涅（リン ネ）',
     degree: '博士 (D2)',
     photoCaption: '撮影日：2026年8月、CMU 🤖、ピッツバーグ ⚙️、アメリカ',
-    easterEggPhotoCaption: '撮影日：2025年11月、アメリカ、ハワイ 🌺',
+    easterEggPhotoCaption: '撮影日：2025年10月、アメリカ、ハワイ 🌺',
     easterEggPhotoSubtitle: '（人生の写真）',
     easterEggHint: '🥚 クリックしてイースターエッグを見る',
     bio: `私は<a href="https://www.u-tokyo.ac.jp/ja/index.html" target="_blank" rel="noopener">東京大学</a>の博士課程2年生（D2）で、<a href="https://sites.google.com/ut-vision.org/ysato/" target="_blank" rel="noopener">佐藤洋一</a>教授の指導のもと、<a href="https://www.cmu.edu/" target="_blank" rel="noopener">カーネギーメロン大学</a>の<a href="https://kriskitani.github.io/" target="_blank" rel="noopener">Kris&nbsp;Kitani</a>教授の共同指導も受けています。東京大学<a href="https://www.iis.u-tokyo.ac.jp/ja/" target="_blank" rel="noopener">生産技術研究所（IIS）</a>を拠点とし、現在はカーネギーメロン大学<a href="https://www.ri.cmu.edu/" target="_blank" rel="noopener">ロボティクス研究所</a>に客員研究員として滞在しています。博士課程の研究は、日本の博士課程学生にとって最も権威あるフェローシップの一つである<a href="https://www.jsps.go.jp/j-pd/" target="_blank" rel="noopener">日本学術振興会（JSPS）特別研究員（DC2）</a>の支援を受けており、CMU RIとの共同研究には<a href="https://www.jst.go.jp/aspire/en/index.html" target="_blank" rel="noopener">JST&nbsp;ASPIRE</a>の支援も受けています。`,
