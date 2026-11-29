@@ -237,7 +237,7 @@ const zh: SiteContent = {
       text: '东京大学奖学金',
       url: 'https://www.u-tokyo.ac.jp/en/prospective-students/fellowship.html',
       explain: '2 年项目，硕士期间全额资助',
-      supp: '2023 年期间仅 22 名学生获得该奖学金',
+      supp: '2023 年东京大学仅 22 名硕士生获得该奖学金',
     },
     {
       text: '中华人民共和国国家奖学金',
@@ -261,7 +261,7 @@ const zh: SiteContent = {
       photoAlt: 'CVPR 2026 杰出审稿人证书',
     },
     {
-      text: '微软亚洲研究院 - 明日之星（Stars of Tomorrow）奖',
+      text: '微软亚洲研究院明日之星（Stars of Tomorrow）奖',
       url: 'https://www.linkedin.com/posts/nie-lin_microsoftresearch-msra-starsoftomorrow-share-7348623898764115969-qQQJ/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADanPIUBOzRUiTiGYjfxReqR5Wk96pMfoKg',
       photo: 'starsOfTomorrow',
       photoAlt: "微软亚洲研究院明日之星（Stars of Tomorrow）奖证书",

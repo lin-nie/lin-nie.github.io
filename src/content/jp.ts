@@ -239,7 +239,7 @@ const jp: SiteContent = {
       text: '東京大学フェローシップ',
       url: 'https://www.u-tokyo.ac.jp/en/prospective-students/fellowship.html',
       explain: '2年間、修士課程の全額奨学金',
-      supp: '2023年、東京大学の修士課程学生は22名のみ',
+      supp: '2023年度に採用された東京大学の修士課程学生は、わずか22名',
     },
     {
       text: '中華人民共和国国家奨学金',
@@ -263,7 +263,7 @@ const jp: SiteContent = {
       photoAlt: 'CVPR 2026 Outstanding Reviewer の賞状',
     },
     {
-      text: 'マイクロソフトアジア研究院 - 明日の星（Stars of Tomorrow）賞',
+      text: 'Microsoft Research Asia 明日の星（Stars of Tomorrow）賞',
       url: 'https://www.linkedin.com/posts/nie-lin_microsoftresearch-msra-starsoftomorrow-share-7348623898764115969-qQQJ/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADanPIUBOzRUiTiGYjfxReqR5Wk96pMfoKg',
       photo: 'starsOfTomorrow',
       photoAlt: "マイクロソフトアジア研究院 明日の星（Stars of Tomorrow）賞の賞状",
