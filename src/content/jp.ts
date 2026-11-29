@@ -226,14 +226,14 @@ const jp: SiteContent = {
     {
       text: '日本学術振興会特別研究員（DC2）',
       url: 'https://www.jsps.go.jp/j-pd/',
-      explain: '日本学術振興会',
+      explain: '日本学術振興会、2026–2028',
       supp: '日本の博士課程学生にとって最も権威あるフェローシップの一つ',
     },
     {
       text: '日本次世代研究者挑戦的研究プログラム（SPRING-GX）',
       url: 'https://www.cis-trans.jp/spring_gx/',
-      explain: '3年間、博士課程の全額奨学金',
-      supp: 'JST 次世代研究者挑戦的研究プログラム JPMJSP2108 の支援、上限額：年間36万円',
+      explain: '博士課程の全額支援、2025–2026',
+      supp: 'JST SPRING（課題番号 JPMJSP2108）の支援、研究費の上限は年間36万円',
     },
     {
       text: '東京大学フェローシップ',
@@ -251,7 +251,7 @@ const jp: SiteContent = {
   awardsLabel: '受賞',
   awards: [
     {
-      text: 'UTokyo-IIS Research Collaboration Initiative Award',
+      text: 'UTokyo-IIS Research Collaboration Initiative Award 2026',
       url: 'https://sites.google.com/g.ecc.u-tokyo.ac.jp/2026-iis-award/home',
       photo: 'iisAward',
       photoAlt: "UTokyo-IIS Research Collaboration Initiative Award 2026 のポスター",
@@ -268,7 +268,7 @@ const jp: SiteContent = {
       photo: 'starsOfTomorrow',
       photoAlt: "マイクロソフトアジア研究院 明日の星（Stars of Tomorrow）賞の賞状",
     },
-    { text: '優秀な学部生の論文' },
+    { text: '優秀卒業論文賞' },
   ],
 
   serviceTitle: '学会活動',

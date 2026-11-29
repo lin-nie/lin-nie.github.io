@@ -234,20 +234,20 @@ const en: SiteContent = {
     {
       text: 'JSPS Research Fellowship for Young Scientists (DC2)',
       url: 'https://www.jsps.go.jp/english/e-pd/',
-      explain: 'Japan Society for the Promotion of Science',
+      explain: 'Japan Society for the Promotion of Science, 2026–2028',
       supp: 'One of the most prestigious fellowships for doctoral students in Japan',
     },
     {
       text: 'SPRING-GX (Next-Generation Researcher)',
       url: 'https://www.cis-trans.jp/spring_gx/',
-      explain: "3-years, Full Funding for Ph.D.'s Program",
-      supp: 'Supported by JST SPRING, Grant Number JPMJSP2108, limit 360,000 JPY per year',
+      explain: 'Full funding for the Ph.D. program, 2025–2026',
+      supp: 'Supported by JST SPRING, Grant Number JPMJSP2108; research budget of up to 360,000 JPY per year',
     },
     {
       text: 'The University of Tokyo Fellowship',
       url: 'https://www.u-tokyo.ac.jp/en/prospective-students/fellowship.html',
-      explain: "2-years, Full Funding for Master's Program",
-      supp: "Only 22 Master's course students of The University of Tokyo in 2023",
+      explain: "2-year full funding for the master's program",
+      supp: "Awarded to only 22 master's students at the University of Tokyo in 2023",
     },
     {
       text: 'National Scholarship of the PRC',
@@ -259,7 +259,7 @@ const en: SiteContent = {
   awardsLabel: 'Awards',
   awards: [
     {
-      text: 'UTokyo-IIS Research Collaboration Initiative Award',
+      text: 'UTokyo-IIS Research Collaboration Initiative Award 2026',
       url: 'https://sites.google.com/g.ecc.u-tokyo.ac.jp/2026-iis-award/home',
       photo: 'iisAward',
       photoAlt: "UTokyo-IIS Research Collaboration Initiative Award 2026 poster",
@@ -276,7 +276,7 @@ const en: SiteContent = {
       photo: 'starsOfTomorrow',
       photoAlt: "'Stars of Tomorrow' Award certificate from Microsoft Research Asia",
     },
-    { text: "Outstanding Undergraduate's Thesis" },
+    { text: 'Outstanding Undergraduate Thesis Award' },
   ],
 
   serviceTitle: 'Academic Service',

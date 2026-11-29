@@ -224,14 +224,14 @@ const zh: SiteContent = {
     {
       text: '日本学术振兴会特别研究员（DC2）',
       url: 'https://www.jsps.go.jp/english/e-pd/',
-      explain: '日本学术振兴会',
+      explain: '日本学术振兴会，2026–2028',
       supp: '日本博士生所能获得的最具声望的奖学金之一',
     },
     {
       text: '日本次世代研究者挑战性研究计划（SPRING-GX）',
       url: 'https://www.cis-trans.jp/spring_gx/',
-      explain: '3 年项目，博士期间全额资助',
-      supp: '由 JST 次世代研究者挑战的研究计划 JPMJSP2108 支援，额度：36 万日元 / 年',
+      explain: '博士期间全额资助，2025–2026',
+      supp: '由 JST SPRING（项目编号 JPMJSP2108）资助，研究经费上限为每年 36 万日元',
     },
     {
       text: '东京大学奖学金',
@@ -249,7 +249,7 @@ const zh: SiteContent = {
   awardsLabel: '奖励',
   awards: [
     {
-      text: 'UTokyo-IIS Research Collaboration Initiative Award',
+      text: 'UTokyo-IIS Research Collaboration Initiative Award 2026',
       url: 'https://sites.google.com/g.ecc.u-tokyo.ac.jp/2026-iis-award/home',
       photo: 'iisAward',
       photoAlt: "UTokyo-IIS Research Collaboration Initiative Award 2026 海报",
@@ -266,7 +266,7 @@ const zh: SiteContent = {
       photo: 'starsOfTomorrow',
       photoAlt: "微软亚洲研究院明日之星（Stars of Tomorrow）奖证书",
     },
-    { text: '优秀本科生论文' },
+    { text: '优秀本科毕业论文奖' },
   ],
 
   serviceTitle: '学术服务',
