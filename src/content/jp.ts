@@ -71,7 +71,7 @@ const jp: SiteContent = {
   { date: "2024.07", html: "1本の論文が <a href=\"https://eccv2024.ecva.net/\">ECCV 2024</a> 本会議に、もう1本が ECCV 2024 HANDS Workshop に採択されました。" },
   { date: "2024.06", html: "<a href=\"https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/\">Microsoft Research Asia</a> で長期研究インターンシップを開始します。<a href=\"https://www.microsoft.com/en-us/research/group/shanghai-ai-ml-group/\">Shanghai AI/ML Group</a> の<a href=\"https://recmind.cn/\">李東勝博士</a>のもとで研究を行います。" },
   { date: "2023.08", html: "<a href=\"https://www.sony.com/en/SonyInfo/technology/about/\">ソニーグループ株式会社 R&D</a>（東京）の Fundamental AI Team で夏季AIインターンシップを開始します。<a href=\"https://jp.linkedin.com/in/takeshi-ohashi-056876ba\">大橋健史博士</a>のもとで研究を行います。" },
-  { date: "2023.03", html: "私は <a href=\"https://www.u-tokyo.ac.jp/en/prospective-students/fellowship.html\">東京大学フェローシップ</a> に選ばれ、東京大学での修士課程において全額奨学金を受けることになります。" },
+  { date: "2023.03", html: "<a href=\"https://www.u-tokyo.ac.jp/en/prospective-students/fellowship.html\">東京大学フェローシップ</a>に選ばれ、東京大学での修士課程において全額奨学金を受けることになります。" },
   { date: "2023.02", html: "東京大学 情報学環・学際情報学府（GSII）の修士課程入学試験に合格し、4月から修士課程に進学します。" },
   { date: "2022.07", html: "私たちの論文 <strong>Knowledge Condensation Distillation</strong> が ECCV 2022 に採択されました！論文とコードを公開しています。<a href=\"https://arxiv.org/pdf/2207.05409.pdf\">[論文]</a><a href=\"https://arxiv.org/abs/2207.05409\">[arXiv プリプリント]</a><a href=\"https://github.com/dzy3/KCD\">[GitHub コード]</a>" },
   { date: "2022.07", html: "<a href=\"https://cvpr2022.thecvf.com/\">CVPR 2022</a>にオンラインで招待参加し、<a href=\"https://eyewear-computing.org/EPIC_CVPR22/\">EPIC 2022</a>の講演に参加しました。" },
