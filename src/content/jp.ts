@@ -90,7 +90,7 @@ const jp: SiteContent = {
   projectLabel: 'プロジェクトページ',
   codeLabel: 'コード',
   videoLabel: 'ビデオ',
-  openreviewLabel: 'Openreview',
+  openreviewLabel: 'OpenReview',
   datasetLabel: 'データセット',
   posterLabel: 'ポスター',
   comingSoonLabel: '近日公開',
@@ -134,20 +134,20 @@ const jp: SiteContent = {
     {
       title: 'Benchmarks and Challenges in Pose Estimation for Egocentric Hand Interactions with Objects',
       authors:
-        '<a href="#">Zicong Fan</a>, <a href="https://tkhkaeio.github.io/" target="_blank" rel="noopener">Takehiko Ohkawa</a>, <a href="#">Linlin Yang</a>, <strong><a href="https://lin-nie.github.io/" target="_blank" rel="noopener">Nie Lin</a></strong>, et al., <a href="#">Angela Yao</a>',
+        '<a href="#">Zicong Fan</a>, <a href="https://tkhkaeio.github.io/" target="_blank" rel="noopener">Takehiko Ohkawa</a>, <a href="#">Linlin Yang</a>, <strong><a href="https://lin-nie.github.io/" target="_blank" rel="noopener">Nie Lin</a></strong>, et al., <a href="#">Angela Yao</a><sup>✉</sup>',
       venue: 'European Conference on Computer Vision (ECCV), 2024',
     },
     {
       title: 'Knowledge Condensation Distillation',
       authors:
-        '<a href="https://chenxinli001.github.io/" target="_blank" rel="noopener">Chenxin Li</a>, <a href="https://lmbxmu.github.io/" target="_blank" rel="noopener">Mingbao Lin</a>, <a href="#">Zhiyuan Ding</a>, <strong><a href="https://lin-nie.github.io/" target="_blank" rel="noopener">Nie Lin</a></strong>, <a href="#">Yihong Zhuang</a>, <a href="https://huangyue05.github.io/" target="_blank" rel="noopener">Yue Huang</a>*, ...',
+        '<a href="https://chenxinli001.github.io/" target="_blank" rel="noopener">Chenxin Li</a>, <a href="https://lmbxmu.github.io/" target="_blank" rel="noopener">Mingbao Lin</a>, <a href="#">Zhiyuan Ding</a>, <strong><a href="https://lin-nie.github.io/" target="_blank" rel="noopener">Nie Lin</a></strong>, <a href="#">Yihong Zhuang</a>, <a href="https://huangyue05.github.io/" target="_blank" rel="noopener">Yue Huang</a><sup>✉</sup>, <a href="#">Xinghao Ding</a>, <a href="#">Liujuan Cao</a>',
       venue: 'European Conference on Computer Vision (ECCV), 2022',
     },
     {
       title: 'EPIC-KITCHENS-100 Unsupervised Domain Adaptation Challenge for Action Recognition 2022 Technical Report',
       authors:
         '<strong><a href="https://lin-nie.github.io/" target="_blank" rel="noopener">Nie Lin</a></strong>, <a href="https://cai-mj.github.io/" target="_blank" rel="noopener">Minjie Cai</a><sup>✉</sup>',
-      venue: 'IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR-EPIC), 2022',
+      venue: 'EPIC Workshop, IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2022',
     },
   ],
 

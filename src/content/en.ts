@@ -155,7 +155,7 @@ const en: SiteContent = {
       title: 'EPIC-KITCHENS-100 Unsupervised Domain Adaptation Challenge for Action Recognition 2022 Technical Report',
       authors:
         '<strong><a href="https://lin-nie.github.io/" target="_blank" rel="noopener">Nie Lin</a></strong>, <a href="https://cai-mj.github.io/" target="_blank" rel="noopener">Minjie Cai</a><sup>✉</sup>',
-      venue: 'IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR-EPIC), 2022',
+      venue: 'EPIC Workshop, IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2022',
     },
   ],
 
