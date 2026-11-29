@@ -12,7 +12,7 @@ const { content } = useLocale()
       <div class="education__body">
         <p class="education__degree">
           <template v-if="entry.degree">{{ entry.degree }} · </template>{{ entry.mentorLabel ?? content.supervisedByLabel }}
-          <a :href="entry.mentorUrl" target="_blank" rel="noopener">{{ entry.mentor }}</a><span v-if="entry.mentorTag"> ({{ entry.mentorTag }})</span><template v-if="entry.mentor2">{{ ' ' }}{{ content.andWord }} <a :href="entry.mentor2Url" target="_blank" rel="noopener">{{ entry.mentor2 }}</a><span v-if="entry.mentor2Tag"> ({{ entry.mentor2Tag }})</span></template>
+          <a :href="entry.mentorUrl" target="_blank" rel="noopener">{{ entry.mentor }}</a><span v-if="entry.mentorTag"> ({{ entry.mentorTag }})</span><template v-if="entry.mentor2">{{ entry.mentor2Label ?? ` ${content.andWord} ` }}<a :href="entry.mentor2Url" target="_blank" rel="noopener">{{ entry.mentor2 }}</a><span v-if="entry.mentor2Tag"> ({{ entry.mentor2Tag }})</span></template>
         </p>
         <p v-if="entry.thesis" class="education__thesis">
           <span class="education__thesis-label">{{ content.thesisLabel }}</span> {{ entry.thesis }}

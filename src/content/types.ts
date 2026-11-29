@@ -65,6 +65,7 @@ export interface EducationEntry {
   mentorUrl: string
   mentorTag?: string
   mentor2?: string
+  mentor2Label?: string
   mentor2Url?: string
   mentor2Tag?: string
   thesis?: string

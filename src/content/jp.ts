@@ -160,21 +160,28 @@ const jp: SiteContent = {
   education: [
     {
       period: '2025 – 現在',
-      degree: 'UTokyo × CMU',
+      degree: '博士課程',
       mentor: '佐藤 洋一',
       mentorUrl: 'https://sites.google.com/ut-vision.org/ysato/',
-      mentorTag: 'UTokyo',
       mentor2: 'Kris Kitani',
       mentor2Url: 'https://kriskitani.github.io/',
-      mentor2Tag: 'CMU',
+      mentor2Label: '、共同指導：',
       institution:
         '<a href="https://www.iis.u-tokyo.ac.jp/en/" target="_blank" rel="noopener">生産技術研究所（Institute of Industrial Science）</a>、<a href="https://www.u-tokyo.ac.jp/ja/index.html" target="_blank" rel="noopener">東京大学</a>（UTokyo, IIS）',
-      institution2:
-        '<a href="https://www.ri.cmu.edu/" target="_blank" rel="noopener">ロボティクス研究所（Robotics Institute）</a>、<a href="https://www.cmu.edu/" target="_blank" rel="noopener">カーネギーメロン大学</a>（CMU, RI）',
-      support: '日本学術振興会特別研究員（JSPS DC）',
+      support: '日本学術振興会特別研究員（DC2）',
       supportUrl: 'https://www.jsps.go.jp/english/e-pd/',
-      support2: '先端国際共同研究推進事業（JST ASPIRE）',
-      support2Url: 'https://www.jst.go.jp/aspire/en/index.html',
+      support2: '日本次世代研究者挑戦的研究プログラム（SPRING-GX）',
+      support2Url: 'https://www.cis-trans.jp/spring_gx/',
+    },
+    {
+      period: '2026 – 2027',
+      degree: '客員研究員',
+      mentor: 'Kris Kitani',
+      mentorUrl: 'https://kriskitani.github.io/',
+      institution:
+        '<a href="https://www.ri.cmu.edu/" target="_blank" rel="noopener">ロボティクス研究所（Robotics Institute）</a>、<a href="https://www.cmu.edu/" target="_blank" rel="noopener">カーネギーメロン大学</a>（CMU, RI）',
+      support: '先端国際共同研究推進事業（JST ASPIRE）',
+      supportUrl: 'https://www.jst.go.jp/aspire/en/index.html',
     },
     {
       period: '2024 – 2025',
@@ -201,7 +208,7 @@ const jp: SiteContent = {
     },
     {
       period: '2023 – 2025',
-      degree: 'UTokyo',
+      degree: '修士課程',
       mentor: '佐藤 洋一',
       mentorUrl: 'https://sites.google.com/ut-vision.org/ysato/',
       thesis: '大量かつ多様な手画像を用いた対照学習による3次元手指姿勢推定の事前学習',

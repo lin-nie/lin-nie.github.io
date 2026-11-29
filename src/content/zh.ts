@@ -158,27 +158,34 @@ const zh: SiteContent = {
   education: [
     {
       period: '2025 – 至今',
-      degree: 'UTokyo × CMU',
-      mentor: '佐藤 洋一',
+      degree: '博士研究生',
+      mentor: '佐藤洋一',
       mentorUrl: 'https://sites.google.com/ut-vision.org/ysato/',
-      mentorTag: 'UTokyo',
       mentor2: 'Kris Kitani',
       mentor2Url: 'https://kriskitani.github.io/',
-      mentor2Tag: 'CMU',
+      mentor2Label: '，共同指导：',
       institution:
         '<a href="https://www.iis.u-tokyo.ac.jp/en/" target="_blank" rel="noopener">生产技术研究所（Institute of Industrial Science）</a>，<a href="https://www.u-tokyo.ac.jp/zh/index.html" target="_blank" rel="noopener">东京大学</a>（UTokyo, IIS）',
-      institution2:
-        '<a href="https://www.ri.cmu.edu/" target="_blank" rel="noopener">机器人研究所（Robotics Institute）</a>，<a href="https://www.cmu.edu/" target="_blank" rel="noopener">卡内基梅隆大学</a>（CMU, RI）',
-      support: '日本学术振兴会特别研究员（JSPS DC）',
+      support: '日本学术振兴会特别研究员（DC2）',
       supportUrl: 'https://www.jsps.go.jp/english/e-pd/',
-      support2: '先端国际共同研究推进事业（JST ASPIRE）',
-      support2Url: 'https://www.jst.go.jp/aspire/en/index.html',
+      support2: '日本次世代研究者挑战性研究计划（SPRING-GX）',
+      support2Url: 'https://www.cis-trans.jp/spring_gx/',
+    },
+    {
+      period: '2026 – 2027',
+      degree: '访问学者',
+      mentor: 'Kris Kitani',
+      mentorUrl: 'https://kriskitani.github.io/',
+      institution:
+        '<a href="https://www.ri.cmu.edu/" target="_blank" rel="noopener">机器人研究所（Robotics Institute）</a>，<a href="https://www.cmu.edu/" target="_blank" rel="noopener">卡内基梅隆大学</a>（CMU, RI）',
+      support: '先端国际共同研究推进事业（JST ASPIRE）',
+      supportUrl: 'https://www.jst.go.jp/aspire/en/index.html',
     },
     {
       period: '2024 – 2025',
       degree: '研究实习生',
       mentorLabel: '导师：',
-      mentor: '李东胜 博士',
+      mentor: '李东胜博士',
       mentorUrl: 'https://recmind.cn/',
       thesis: 'EgoBrain 项目',
       institution:
@@ -191,7 +198,7 @@ const zh: SiteContent = {
       period: '2023',
       degree: '研究实习生',
       mentorLabel: '导师：',
-      mentor: '大桥健史 博士',
+      mentor: '大桥健史博士',
       mentorUrl: 'https://jp.linkedin.com/in/takeshi-ohashi-056876ba',
       thesis: '多模态模型量化',
       institution:
@@ -199,10 +206,10 @@ const zh: SiteContent = {
     },
     {
       period: '2023 – 2025',
-      degree: 'UTokyo',
-      mentor: '佐藤 洋一',
+      degree: '硕士研究生',
+      mentor: '佐藤洋一',
       mentorUrl: 'https://sites.google.com/ut-vision.org/ysato/',
-      thesis: '基于对比学习的野外大规模手部图像三维手势估计预训练方法',
+      thesis: '基于对比学习的野外大规模手部图像三维手部姿态估计预训练方法',
       institution:
         '<a href="https://www.iis.u-tokyo.ac.jp/en/" target="_blank" rel="noopener">生产技术研究所（Institute of Industrial Science）</a>，<a href="https://www.u-tokyo.ac.jp/zh/index.html" target="_blank" rel="noopener">东京大学</a>（UTokyo, IIS）',
       support: '东京大学奖学金',

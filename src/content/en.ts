@@ -168,21 +168,28 @@ const en: SiteContent = {
   education: [
     {
       period: '2025 – Now',
-      degree: 'UTokyo × CMU',
+      degree: 'Ph.D. Student',
       mentor: 'Yoichi Sato',
       mentorUrl: 'https://sites.google.com/ut-vision.org/ysato/',
-      mentorTag: 'UTokyo',
       mentor2: 'Kris Kitani',
       mentor2Url: 'https://kriskitani.github.io/',
-      mentor2Tag: 'CMU',
+      mentor2Label: ' and co‑advised by Prof. ',
       institution:
         '<a href="https://www.iis.u-tokyo.ac.jp/en/" target="_blank" rel="noopener">The Institute of Industrial Science</a>, <a href="https://www.u-tokyo.ac.jp/en/" target="_blank" rel="noopener">The University of Tokyo</a> (UTokyo, IIS)',
-      institution2:
-        '<a href="https://www.ri.cmu.edu/" target="_blank" rel="noopener">Robotics Institute</a>, <a href="https://www.cmu.edu/" target="_blank" rel="noopener">Carnegie Mellon University</a> (CMU, RI)',
-      support: 'Research Fellowship of the Japan Society for the Promotion of Science (JSPS DC)',
+      support: 'JSPS Research Fellowship for Young Scientists (DC2)',
       supportUrl: 'https://www.jsps.go.jp/english/e-pd/',
-      support2: 'Adopting Sustainable Partnerships for Innovative Research Ecosystem (JST ASPIRE)',
-      support2Url: 'https://www.jst.go.jp/aspire/en/index.html',
+      support2: 'JST Program for Developing Next‑Generation Researchers (SPRING‑GX)',
+      support2Url: 'https://www.cis-trans.jp/spring_gx/',
+    },
+    {
+      period: '2026 – 2027',
+      degree: 'Visiting Scholar',
+      mentor: 'Kris Kitani',
+      mentorUrl: 'https://kriskitani.github.io/',
+      institution:
+        '<a href="https://www.ri.cmu.edu/" target="_blank" rel="noopener">Robotics Institute</a>, <a href="https://www.cmu.edu/" target="_blank" rel="noopener">Carnegie Mellon University</a> (CMU, RI)',
+      support: 'Adopting Sustainable Partnerships for Innovative Research Ecosystem (JST ASPIRE)',
+      supportUrl: 'https://www.jst.go.jp/aspire/en/index.html',
     },
     {
       period: '2024 – 2025',
@@ -209,7 +216,7 @@ const en: SiteContent = {
     },
     {
       period: '2023 – 2025',
-      degree: 'UTokyo',
+      degree: "Master's Student",
       mentor: 'Yoichi Sato',
       mentorUrl: 'https://sites.google.com/ut-vision.org/ysato/',
       thesis: 'Pre-Training for 3D Hand Pose Estimation with Contrastive Learning on Large-Scale Hand Images in the Wild',
