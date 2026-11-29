@@ -302,11 +302,6 @@ const en: SiteContent = {
       role: 'Leader',
     },
     {
-      name: '<a href="https://www.cis-trans.jp/spring_gx/" target="_blank" rel="noopener">JST Program for Developing Next-Generation Researchers (SPRING-GX)</a>',
-      match: 'JST SPRING Grant Number JPMJSP2108',
-      role: 'Leader',
-    },
-    {
       name: '<a href="https://bioskilldx.github.io/" target="_blank" rel="noopener">BioSkillDX: Unlocking Tacit Knowledge for Experimental Work Support in Life Sciences</a>',
       match: 'JST K Program (Key and Advanced Technology R&D through Cross Community Collaboration Program)',
       note: 'August 2025 – July 2030',
@@ -319,19 +314,16 @@ const en: SiteContent = {
       role: 'Member',
     },
     {
-      name: '<a href="https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-24K02956/" target="_blank" rel="noopener">Semantic Deepening AI of Video-based Human Behavior Understanding</a>',
+      name: '<a href="https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-24K02956/" target="_blank" rel="noopener">Semantic Deepening of Video-based Human Behavior Understanding</a>',
       match: 'JSPS KAKENHI Grant Number JP24K02956',
-      role: 'Member',
+      note: 'April 2024 – March 2027',
+      role: 'Collaborator',
     },
     {
       name: '<a href="https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-22KF0119/" target="_blank" rel="noopener">Learning and Prediction of Human Behavior via Multimodal Analysis of First-Person Perspective Instructional Videos</a>',
       match: 'JSPS KAKENHI Grant Number JP22KF0119',
-      role: 'Member',
-    },
-    {
-      name: '<a href="https://www.jst.go.jp/kisoken/act-x/en/project/111F001/111F001_2020.html" target="_blank" rel="noopener">Human Behavior Understanding via Imitative AI</a>',
-      match: 'JST ACT-X Grant Number JPMJAX2007',
-      role: 'Member',
+      note: 'March 2023 – March 2025',
+      role: 'Collaborator',
     },
   ],
 

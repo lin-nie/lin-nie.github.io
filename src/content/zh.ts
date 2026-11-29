@@ -292,11 +292,6 @@ const zh: SiteContent = {
       role: '负责人',
     },
     {
-      name: '<a href="https://www.cis-trans.jp/spring_gx/" target="_blank" rel="noopener">JST 次世代研究者挑战的研究项目（SPRING-GX）</a>',
-      match: 'JST SPRING Grant Number JPMJSP2108',
-      role: '负责人',
-    },
-    {
       name: '<a href="https://bioskilldx.github.io/" target="_blank" rel="noopener">BioSkillDX：解锁生命科学实验操作中的隐性知识以支持实验工作</a>',
       match: 'JST K Program（跨领域协作重要技术研发计划）',
       note: '2025 年 8 月 – 2030 年 7 月',
@@ -311,17 +306,14 @@ const zh: SiteContent = {
     {
       name: '<a href="https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-24K02956/" target="_blank" rel="noopener">基于影像的人物行为理解的语义深化</a>',
       match: 'JSPS KAKENHI Grant Number JP24K02956',
-      role: '参与',
+      note: '2024 年 4 月 – 2027 年 3 月',
+      role: '合作',
     },
     {
       name: '<a href="https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-22KF0119/" target="_blank" rel="noopener">通过第一人称视角教学影像的多模态分析进行人物行为的学习与预测</a>',
       match: 'JSPS KAKENHI Grant Number JP22KF0119',
-      role: '参与',
-    },
-    {
-      name: '<a href="https://www.jst.go.jp/kisoken/act-x/en/project/111F001/111F001_2020.html" target="_blank" rel="noopener">利用模仿型人工智能理解人类行为</a>',
-      match: 'JST ACT-X Grant Number JPMJAX2007',
-      role: '参与',
+      note: '2023 年 3 月 – 2025 年 3 月',
+      role: '合作',
     },
   ],
 

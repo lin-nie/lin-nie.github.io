@@ -42,7 +42,6 @@ const { content } = useLocale()
 
 .fund__list strong {
   font-size: 0.9rem;
-  white-space: nowrap;
 }
 
 .fund__role {
@@ -65,11 +64,5 @@ const { content } = useLocale()
   margin: 0.1rem 0 0;
   font-style: italic;
   color: var(--color-text-muted);
-}
-
-@media (max-width: 42rem) {
-  .fund__list strong {
-    white-space: normal;
-  }
 }
 </style>

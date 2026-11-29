@@ -294,11 +294,6 @@ const jp: SiteContent = {
       role: '代表',
     },
     {
-      name: '<a href="https://www.cis-trans.jp/spring_gx/" target="_blank" rel="noopener">JST 次世代研究者挑戦的研究プログラム (SPRING-GX)</a>',
-      match: 'JST SPRING Grant Number JPMJSP2108',
-      role: '代表',
-    },
-    {
       name: '<a href="https://bioskilldx.github.io/" target="_blank" rel="noopener">BioSkillDX：ライフサイエンス実験作業における暗黙知の獲得と作業支援</a>',
       match: 'JST Kプログラム（経済安全保障重要技術育成プログラム）',
       note: '2025年8月～2030年7月',
@@ -311,19 +306,16 @@ const jp: SiteContent = {
       role: '参加',
     },
     {
-      name: '<a href="https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-24K02956/" target="_blank" rel="noopener">映像に基づく人物行動理解の意味的AI深化</a>',
+      name: '<a href="https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-24K02956/" target="_blank" rel="noopener">映像に基づく人物行動理解の意味的深化</a>',
       match: 'JSPS KAKENHI Grant Number JP24K02956',
-      role: '参加',
+      note: '2024年4月～2027年3月',
+      role: '研究協力',
     },
     {
       name: '<a href="https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-22KF0119/" target="_blank" rel="noopener">一人称視点教示映像のマルチモーダル解析による人物行動の学習と予測</a>',
       match: 'JSPS KAKENHI Grant Number JP22KF0119',
-      role: '参加',
-    },
-    {
-      name: '<a href="https://www.jst.go.jp/kisoken/act-x/en/project/111F001/111F001_2020.html" target="_blank" rel="noopener">模倣型AIによる人間行動の理解</a>',
-      match: 'JST ACT-X Grant Number JPMJAX2007',
-      role: '参加',
+      note: '2023年3月～2025年3月',
+      role: '研究協力',
     },
   ],
 

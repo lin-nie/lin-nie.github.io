@@ -383,4 +383,20 @@ const showEasterEgg = ref(false)
     letter-spacing: 0.04em;
   }
 }
+
+/* PDF/print engines often ignore backface-visibility, which made the back
+   photo show through with the front caption. Print only the visible face. */
+@media print {
+  .profile__photo-flip,
+  .profile__photo--back {
+    transform: none;
+    transition: none;
+  }
+
+  .profile__photo-flip:not(.profile__photo-flip--flipped) .profile__photo--back,
+  .profile__photo-flip--flipped .profile__photo--front,
+  .profile__photo-hint {
+    display: none;
+  }
+}
 </style>
