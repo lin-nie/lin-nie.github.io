@@ -52,6 +52,7 @@ const jp: SiteContent = {
   photoShowLabel: '写真',
   photoHideLabel: '写真を閉じる',
   news: [
+  { date: "2026.12", html: "感謝祭を機に、これまで支えてくださった皆さま（指導者、<span style=\"white-space: nowrap\">奨学金プログラム</span>、共同研究者など）への<span style=\"white-space: nowrap\">感謝</span>を込めて、無料の<a href=\"#office-hours\">オフィスアワー</a>を始めました。世界中の大学生・大学院生や若手研究者の方は、30分間のビデオ相談をお気軽にお申し込みください！" },
   { date: "2026.11", html: "<a href=\"https://www.corl.org/\">2026 Conference on Robot Learning（CoRL 2026）</a>（11月9日〜12日、テキサス州オースティン）に参加しました！" },
   { date: "2026.10", html: "<a href=\"https://sites.google.com/g.ecc.u-tokyo.ac.jp/2026-iis-award/home\">UTokyo-IIS Research Collaboration Initiative Award 2026</a> を受賞しました！産官学・地域・国際連携研究活動に意欲的に取り組む大学院生を対象とした賞で、東京大学で毎年度 5 名のみ選出されます。", photo: "iisAward", photoAlt: "UTokyo-IIS Research Collaboration Initiative Award 2026 のポスター" },
   { date: "2026.10", html: "<a href=\"https://2026.ieee-iros.org/\">IROS 2026</a> の期間中、CMU のロボット施設見学ツアーで、<a href=\"https://www.ri.cmu.edu/robotics-groups/cognitive-assistance-laboratory/\">研究室</a>として <a href=\"https://www.amazon.com/\">Amazon</a> のロボットを参加者に紹介しました。<a href=\"https://www.cmu.edu/news/stories/archives/2026/october/cmu-robotics-expertise-and-facilities-attract-iros-2026-conference-attendees\">CMU News</a> と <a href=\"https://www.linkedin.com/posts/cmu-ri_iros2026-iros2026-activity-7516229059706560512-dhmF/\">CMU RI の LinkedIn</a> でも紹介されています！", photo: "irosSprout", photoAlt: "IROS 2026 の CMU 施設見学で展示された Amazon のロボット" },
@@ -282,6 +283,13 @@ const jp: SiteContent = {
         { area: "マルチメディア：", html: "ACM&nbsp;MM&nbsp;2025" },
       ],
     },
+  ],
+
+  officeHoursTitle: "オフィスアワー · Pay It Forward",
+  officeHours: [
+    "世界中の大学生・大学院生や若手研究者を対象に、30分間の無料ビデオ相談を行っています。研究のこと、海外の<span style=\"white-space: nowrap\">博士課程</span>への出願、インターンシップ、進路の悩みなど、気軽にご相談ください。これまで支えてくださった皆さま（指導者、<span style=\"white-space: nowrap\">奨学金プログラム</span>、共同研究者など）に心から感謝しており、その恩を次の世代へ送っていきたいと<span style=\"white-space: nowrap\">考えています。</span>",
+    "私が謝礼を受け取ることは一切ありません。相談がお役に立ったら、お住まいの地域の時給1時間分に相当する金額を<a href=\"https://www.ifrc.org/\" target=\"_blank\" rel=\"noopener\" style=\"white-space: nowrap\">赤十字</a>や信頼できる慈善団体に寄付していただけると嬉しいです。よろしければ寄付の証明も送ってください。この相談を通じて集まった寄付の総額を皆さんと共有したいと思います（公開するのは総額のみで、個人情報は一切<span style=\"white-space: nowrap\">公開しません</span>）。今は寄付が難しい場合は、寄付なしで構いません。理由の説明も必要ありません。",
+    "<strong>毎月4枠。</strong>お申し込みは、件名を「Office Hours」として、簡単な自己紹介とご相談内容を<a href=\"mailto:nie.lin@hotmail.com?subject=Office%20Hours\">メール</a>でお送りください。対応言語は英語・日本語・中国語です。",
   ],
 
   fundTitle: '研究ファンド',

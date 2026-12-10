@@ -60,6 +60,7 @@ const en: SiteContent = {
   photoShowLabel: 'Photo',
   photoHideLabel: 'Hide photo',
   news: [
+  { date: "2026.12", html: "In the spirit of Thanksgiving, I’m very grateful to everyone who has helped me along the way (my&nbsp;mentors, fellowship programs, collaborators, and many others) — so I’m opening free <a href=\"#office-hours\">Office Hours</a> to pay it forward. University students and early‑career researchers anywhere are welcome to request a 30-minute chat!" },
   { date: "2026.11", html: "Attended the <a href=\"https://www.corl.org/\">2026 Conference on Robot Learning (CoRL 2026)</a> in Austin, Texas (Nov. 9–12)!" },
   { date: "2026.10", html: "Honored to receive the <a href=\"https://sites.google.com/g.ecc.u-tokyo.ac.jp/2026-iis-award/home\">UTokyo-IIS Research Collaboration Initiative Award 2026</a>, which recognizes graduate students actively engaged in industry–academia, regional, and international research collaboration — only five awardees are selected across the University of Tokyo each year!", photo: "iisAward", photoAlt: "UTokyo-IIS Research Collaboration Initiative Award 2026 poster" },
   { date: "2026.10", html: "During <a href=\"https://2026.ieee-iros.org/\">IROS 2026</a>, <a href=\"https://www.ri.cmu.edu/robotics-groups/cognitive-assistance-laboratory/\">our lab</a> showcased an <a href=\"https://www.amazon.com/\">Amazon</a> robot to attendees touring CMU's robotics facilities — featured in <a href=\"https://www.cmu.edu/news/stories/archives/2026/october/cmu-robotics-expertise-and-facilities-attract-iros-2026-conference-attendees\">CMU News</a> and on <a href=\"https://www.linkedin.com/posts/cmu-ri_iros2026-iros2026-activity-7516229059706560512-dhmF/\">CMU RI’s LinkedIn</a>!", photo: "irosSprout", photoAlt: "An Amazon robot at the IROS 2026 CMU facility tours" },
@@ -290,6 +291,13 @@ const en: SiteContent = {
         { area: "Multimedia:", html: "ACM&nbsp;MM&nbsp;2025" },
       ],
     },
+  ],
+
+  officeHoursTitle: "Office Hours · Pay It Forward",
+  officeHours: [
+    "I offer free 30-minute video chats to university students and early‑career researchers anywhere in the world — about research, applying for a PhD abroad, internships, or finding your direction. I am very grateful to everyone who has helped me along the way (my&nbsp;mentors, fellowship programs, collaborators, and many others), and these chats are my way of passing it on.",
+    "I never receive any payment. If our chat helped you, please donate the equivalent of one hour of your local wage to the <a href=\"https://www.ifrc.org/\" target=\"_blank\" rel=\"noopener\">Red&nbsp;Cross</a> or a charity you trust — and if you like, send me the receipt so I can share how much these chats have raised together (only the total, never any names or personal details). If donating would be hard for you right now, just skip it; no&nbsp;explanation needed.",
+    "<strong>4 slots each month.</strong> To request one, <a href=\"mailto:nie.lin@hotmail.com?subject=Office%20Hours\">email me</a> with the subject “Office Hours”, a short introduction, and what you would like to talk about. Chats can be in English, Japanese, or Chinese.",
   ],
 
   fundTitle: 'Research Funding',

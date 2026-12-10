@@ -50,6 +50,7 @@ const zh: SiteContent = {
   photoShowLabel: '照片',
   photoHideLabel: '收起照片',
   news: [
+  { date: "2026.12", html: "感恩节之际，我非常感谢一路上帮助过我的人（我的导师、奖学金项目、合作者等人）。为了把这份帮助传递下去，我开设了免费的<a href=\"#office-hours\">答疑时间</a>，欢迎世界各地的大学生、研究生和青年研究者申请 30 分钟的<span style=\"white-space: nowrap\">视频交流！</span>" },
   { date: "2026.11", html: "参加了 <a href=\"https://www.corl.org/\">2026 年机器人学习大会（CoRL 2026）</a>（11月9日–12日，德克萨斯州奥斯汀）！" },
   { date: "2026.10", html: "荣获 <a href=\"https://sites.google.com/g.ecc.u-tokyo.ac.jp/2026-iis-award/home\">UTokyo-IIS Research Collaboration Initiative Award 2026</a>！该奖表彰积极开展产学研、地区及国际合作研究的研究生，每年度东京大学只评选 5 人。", photo: "iisAward", photoAlt: "UTokyo-IIS Research Collaboration Initiative Award 2026 海报" },
   { date: "2026.10", html: "<a href=\"https://2026.ieee-iros.org/\">IROS 2026</a> 期间，<a href=\"https://www.ri.cmu.edu/robotics-groups/cognitive-assistance-laboratory/\">我们实验室</a>在 CMU 机器人设施参观活动中向参会者展示了<a href=\"https://www.amazon.com/\">亚马逊</a>机器人，相关报道见 <a href=\"https://www.cmu.edu/news/stories/archives/2026/october/cmu-robotics-expertise-and-facilities-attract-iros-2026-conference-attendees\">CMU News</a> 和 <a href=\"https://www.linkedin.com/posts/cmu-ri_iros2026-iros2026-activity-7516229059706560512-dhmF/\">CMU RI 的 LinkedIn</a>！", photo: "irosSprout", photoAlt: "IROS 2026 CMU 设施参观中的亚马逊机器人" },
@@ -280,6 +281,13 @@ const zh: SiteContent = {
         { area: "多媒体：", html: "ACM&nbsp;MM&nbsp;2025" },
       ],
     },
+  ],
+
+  officeHoursTitle: "答疑时间 · 爱心传递",
+  officeHours: [
+    "我为世界各地的大学生、研究生和青年研究者提供免费的 30 分钟视频交流，可以聊科研、申请海外博士、实习，或者如何找到自己的方向。我非常感谢一路上帮助过我的人（我的导师、奖学金项目、合作者等人），也想用这种方式把这份<span style=\"white-space: nowrap\">帮助传递下去。</span>",
+    "我不会收取任何费用。如果这次交流对你有帮助，请把相当于你当地一小时工资的金额捐给<a href=\"https://www.ifrc.org/\" target=\"_blank\" rel=\"noopener\" style=\"white-space: nowrap\">红十字会</a>或你信任的慈善机构；如果愿意，也可以把捐款凭证发给我，我会和大家分享这些交流一共促成了多少捐款（只公开总金额，不公开任何<span style=\"white-space: nowrap\">个人信息</span>）。如果现在捐款有困难，直接跳过就好，不需要任何说明。",
+    "<strong>每月 4 个名额。</strong>申请请<a href=\"mailto:nie.lin@hotmail.com?subject=Office%20Hours\">发邮件给我</a>，标题写「Office Hours」，简单介绍一下自己和想聊的内容即可。交流语言可选英语、日语或中文。",
   ],
 
   fundTitle: '参与基金',

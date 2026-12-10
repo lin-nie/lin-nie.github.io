@@ -118,6 +118,8 @@ export interface SiteContent {
   awards: { text: string; url?: string; photo?: string; photoAlt?: string }[]
 
   serviceTitle: string
+  officeHoursTitle: string
+  officeHours: string[]
   service: { label: string; items: { area: string; html: string }[] }[]
 
   fundTitle: string
