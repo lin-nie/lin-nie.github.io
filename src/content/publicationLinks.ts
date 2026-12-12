@@ -20,6 +20,7 @@ export interface PublicationLinks {
   project?: string
   projectComingSoon?: boolean
   code?: string
+  demo?: string
   video?: string
   openreview?: string
   dataset?: string
@@ -36,6 +37,8 @@ export const publicationLinks: PublicationLinks[] = [
     isNew: true,
     paper: 'https://arxiv.org/abs/2608.04196',
     project: 'https://lin-nie.github.io/SiMDex/',
+    code: 'https://github.com/lin-nie/SiMDex',
+    demo: 'https://huggingface.co/spaces/lin-nie/SiMDex',
     video: 'https://www.youtube.com/watch?v=SsqdK0xTtzY',
   },
   {

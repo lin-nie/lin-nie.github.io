@@ -60,6 +60,7 @@ const en: SiteContent = {
   photoShowLabel: 'Photo',
   photoHideLabel: 'Hide photo',
   news: [
+  { date: "2026.12", html: "The <a href=\"https://github.com/lin-nie/SiMDex\">code</a> and <a href=\"https://huggingface.co/spaces/lin-nie/SiMDex\">online demo</a> of <a href=\"https://lin-nie.github.io/SiMDex/\">SiMDex</a> are now public — try finding human hand motions that match a robot clip, right in your browser!" },
   { date: "2026.12", html: "In the spirit of Thanksgiving, I’m very grateful to everyone who has helped me along the way (my&nbsp;mentors, fellowship programs, collaborators, and many others) — so I’m opening free <a href=\"#office-hours\">Office Hours</a> to pay it forward. University students and early‑career researchers anywhere are welcome to request a 30-minute chat!" },
   { date: "2026.11", html: "Attended the <a href=\"https://www.corl.org/\">2026 Conference on Robot Learning (CoRL 2026)</a> in Austin, Texas (Nov. 9–12)!" },
   { date: "2026.10", html: "Honored to receive the <a href=\"https://sites.google.com/g.ecc.u-tokyo.ac.jp/2026-iis-award/home\">UTokyo-IIS Research Collaboration Initiative Award 2026</a>, which recognizes graduate students actively engaged in industry–academia, regional, and international research collaboration — only five awardees are selected across the University of Tokyo each year!", photo: "iisAward", photoAlt: "UTokyo-IIS Research Collaboration Initiative Award 2026 poster" },
@@ -98,6 +99,7 @@ const en: SiteContent = {
   paperLabel: 'Paper',
   projectLabel: 'Project Page',
   codeLabel: 'Code',
+  demoLabel: 'Demo',
   videoLabel: 'Video',
   openreviewLabel: 'OpenReview',
   datasetLabel: 'Dataset',

@@ -96,6 +96,7 @@ export interface SiteContent {
   paperLabel: string
   projectLabel: string
   codeLabel: string
+  demoLabel: string
   videoLabel: string
   openreviewLabel: string
   datasetLabel: string

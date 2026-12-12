@@ -50,6 +50,7 @@ const zh: SiteContent = {
   photoShowLabel: '照片',
   photoHideLabel: '收起照片',
   news: [
+  { date: "2026.12", html: "<a href=\"https://lin-nie.github.io/SiMDex/\">SiMDex</a> 的<a href=\"https://github.com/lin-nie/SiMDex\">代码</a>和<a href=\"https://huggingface.co/spaces/lin-nie/SiMDex\">在线演示</a>已经公开！欢迎在浏览器里<span style=\"white-space: nowrap\">试一试</span>：为一段机器人动作找到相匹配的人手动作。" },
   { date: "2026.12", html: "感恩节之际，我非常感谢一路上帮助过我的人（我的导师、奖学金项目、合作者等人）。为了把这份帮助传递下去，我开设了免费的<a href=\"#office-hours\">答疑时间</a>，欢迎世界各地的大学生、研究生和青年研究者申请 30 分钟的<span style=\"white-space: nowrap\">视频交流！</span>" },
   { date: "2026.11", html: "参加了 <a href=\"https://www.corl.org/\">2026 年机器人学习大会（CoRL 2026）</a>（11月9日–12日，德克萨斯州奥斯汀）！" },
   { date: "2026.10", html: "荣获 <a href=\"https://sites.google.com/g.ecc.u-tokyo.ac.jp/2026-iis-award/home\">UTokyo-IIS Research Collaboration Initiative Award 2026</a>！该奖表彰积极开展产学研、地区及国际合作研究的研究生，每年度东京大学只评选 5 人。", photo: "iisAward", photoAlt: "UTokyo-IIS Research Collaboration Initiative Award 2026 海报" },
@@ -88,6 +89,7 @@ const zh: SiteContent = {
   paperLabel: '论文',
   projectLabel: '项目页面',
   codeLabel: 'GitHub 代码',
+  demoLabel: '在线演示',
   videoLabel: '视频',
   openreviewLabel: 'OpenReview',
   datasetLabel: '数据集',

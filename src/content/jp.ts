@@ -52,6 +52,7 @@ const jp: SiteContent = {
   photoShowLabel: '写真',
   photoHideLabel: '写真を閉じる',
   news: [
+  { date: "2026.12", html: "<a href=\"https://lin-nie.github.io/SiMDex/\">SiMDex</a>の<a href=\"https://github.com/lin-nie/SiMDex\">コード</a>と<a href=\"https://huggingface.co/spaces/lin-nie/SiMDex\">オンラインデモ</a>を公開しました！ロボットの動きに合う人の手の動きを、<span style=\"white-space: nowrap\">ブラウザ上で</span>検索できます。ぜひお試しください。" },
   { date: "2026.12", html: "感謝祭を機に、これまで支えてくださった皆さま（指導者、<span style=\"white-space: nowrap\">奨学金プログラム</span>、共同研究者など）への<span style=\"white-space: nowrap\">感謝</span>を込めて、無料の<a href=\"#office-hours\">オフィスアワー</a>を始めました。世界中の大学生・大学院生や若手研究者の方は、30分間のビデオ相談をお気軽にお申し込みください！" },
   { date: "2026.11", html: "<a href=\"https://www.corl.org/\">2026 Conference on Robot Learning（CoRL 2026）</a>（11月9日〜12日、テキサス州オースティン）に参加しました！" },
   { date: "2026.10", html: "<a href=\"https://sites.google.com/g.ecc.u-tokyo.ac.jp/2026-iis-award/home\">UTokyo-IIS Research Collaboration Initiative Award 2026</a> を受賞しました！産官学・地域・国際連携研究活動に意欲的に取り組む大学院生を対象とした賞で、東京大学で毎年度 5 名のみ選出されます。", photo: "iisAward", photoAlt: "UTokyo-IIS Research Collaboration Initiative Award 2026 のポスター" },
@@ -90,6 +91,7 @@ const jp: SiteContent = {
   paperLabel: '論文',
   projectLabel: 'プロジェクトページ',
   codeLabel: 'コード',
+  demoLabel: 'デモ',
   videoLabel: 'ビデオ',
   openreviewLabel: 'OpenReview',
   datasetLabel: 'データセット',

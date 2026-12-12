@@ -21,6 +21,7 @@ const linksFor = (i: number) => {
     entries.push({ label, url: pl.project })
   }
   if (pl.code) entries.push({ label: content.value.codeLabel, url: pl.code })
+  if (pl.demo) entries.push({ label: content.value.demoLabel, url: pl.demo })
   if (pl.video) entries.push({ label: content.value.videoLabel, url: pl.video })
   if (pl.openreview) entries.push({ label: content.value.openreviewLabel, url: pl.openreview })
   if (pl.dataset) entries.push({ label: content.value.datasetLabel, url: pl.dataset })
