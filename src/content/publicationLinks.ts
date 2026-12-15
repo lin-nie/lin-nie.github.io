@@ -57,7 +57,7 @@ export const publicationLinks: PublicationLinks[] = [
     teaserVideo: pub6Teaser,
     paper: 'https://openreview.net/pdf?id=96jZFqM5E0',
     openreview: 'https://openreview.net/forum?id=96jZFqM5E0',
-    project: 'https://tkhkaeio.github.io/projects/25-simhand/index.html',
+    project: 'https://lin-nie.github.io/SiMHand/',
     code: 'https://github.com/ut-vision/SiMHand',
     poster: 'https://iclr.cc/media/PosterPDFs/ICLR%202025/30721.png?t=1743670691.9962842',
     venueIcon: iclrIcon,
