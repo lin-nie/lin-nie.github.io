@@ -52,6 +52,7 @@ const jp: SiteContent = {
   photoShowLabel: '写真',
   photoHideLabel: '写真を閉じる',
   news: [
+  { date: "2026.12", html: "私たちの論文 <a href=\"https://lin-nie.github.io/SiMDex/\">SiMDex</a> が <a href=\"https://iclr.cc/\">ICLR 2027</a> に採択されました！" },
   { date: "2026.12", html: "<a href=\"https://lin-nie.github.io/SiMDex/\">SiMDex</a>の<a href=\"https://github.com/lin-nie/SiMDex\">コード</a>と<a href=\"https://huggingface.co/spaces/lin-nie/SiMDex\">オンラインデモ（Hugging Face）</a>を公開しました！ロボットの動きに合う人の手の<span style=\"white-space: nowrap\">動きを、</span><span style=\"white-space: nowrap\">ブラウザ上で</span>検索できます。ぜひお試しください。" },
   { date: "2026.12", html: "感謝祭を機に、これまで支えてくださった皆さま（指導者、<span style=\"white-space: nowrap\">奨学金プログラム</span>、共同研究者など）への<span style=\"white-space: nowrap\">感謝</span>を込めて、無料の<a href=\"#office-hours\">オフィスアワー</a>を始めました。世界中の大学生・大学院生や若手研究者の方は、30分間のビデオ相談をお気軽にお申し込みください！" },
   { date: "2026.11", html: "<a href=\"https://www.corl.org/\">2026 Conference on Robot Learning（CoRL 2026）</a>（11月9日〜12日、テキサス州オースティン）に参加しました！" },
