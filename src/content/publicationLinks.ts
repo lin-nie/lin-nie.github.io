@@ -40,6 +40,7 @@ export const publicationLinks: PublicationLinks[] = [
     code: 'https://github.com/lin-nie/SiMDex',
     demo: 'https://huggingface.co/spaces/lin-nie/SiMDex',
     video: 'https://www.youtube.com/watch?v=SsqdK0xTtzY',
+    venueIcon: iclrIcon,
   },
   {
     image: pub7,
