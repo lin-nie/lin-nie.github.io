@@ -37,7 +37,7 @@ export const publicationLinks: PublicationLinks[] = [
     isNew: true,
     paper: 'https://arxiv.org/abs/2608.04196',
     project: 'https://lin-nie.github.io/SiMDex/',
-    // code: 'https://github.com/lin-nie/SiMDex', // temporarily hidden until the open-source release issues are resolved
+    code: 'https://github.com/lin-nie/SiMDex',
     demo: 'https://huggingface.co/spaces/lin-nie/SiMDex',
     video: 'https://www.youtube.com/watch?v=SsqdK0xTtzY',
     openreview: 'https://openreview.net/forum?id=rQZIZfKRfg',
