@@ -92,7 +92,7 @@ const jp: SiteContent = {
   paperLabel: '論文',
   projectLabel: 'プロジェクトページ',
   codeLabel: 'コード',
-  demoLabel: 'Hugging Face',
+  demoLabel: 'Hugging Face（デモ）',
   videoLabel: 'ビデオ',
   openreviewLabel: 'OpenReview',
   datasetLabel: 'データセット',

@@ -100,7 +100,7 @@ const en: SiteContent = {
   paperLabel: 'Paper',
   projectLabel: 'Project Page',
   codeLabel: 'Code',
-  demoLabel: 'Hugging Face',
+  demoLabel: 'Hugging Face (demo)',
   videoLabel: 'Video',
   openreviewLabel: 'OpenReview',
   datasetLabel: 'Dataset',

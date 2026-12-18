@@ -90,7 +90,7 @@ const zh: SiteContent = {
   paperLabel: '论文',
   projectLabel: '项目页面',
   codeLabel: 'GitHub 代码',
-  demoLabel: 'Hugging Face',
+  demoLabel: 'Hugging Face（演示）',
   videoLabel: '视频',
   openreviewLabel: 'OpenReview',
   datasetLabel: '数据集',

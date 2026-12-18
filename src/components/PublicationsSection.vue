@@ -144,6 +144,10 @@ video.pubs__image {
   margin: 0;
 }
 
+.pubs__links a {
+  white-space: nowrap;
+}
+
 @media (max-width: 32rem) {
   .pubs__item {
     flex-direction: column;
